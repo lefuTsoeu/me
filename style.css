@@ -1,0 +1,368 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color:#75748b ;
+}
+
+body {
+  font-family: 'cursive;','arial', 'cursive';
+  background-color: #56674b;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background-color:#11123b;
+  color: #fff;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  padding: 8px 15px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+  background-color: #00b894;
+}
+
+
+.menu-icon {
+  display: none;
+  font-size: 1.8em;
+  cursor: pointer;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+    background-color: #44423b;
+    position: absolute;
+    top: 65px;
+    right: 0;
+    width: 100%;
+    display: none;
+  }
+
+  #menu-toggle:checked + .menu-icon + .navbar ul {
+    display: flex;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+}
+
+.hero {
+  background: linear-gradient(rgba(0, 76, 63, 0.8), rgba(0, 76, 63, 0.8)),
+              url('https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1350&q=80')
+              center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.1em;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #00b894;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #019e7b;
+  transform: rotate(5deg);
+}
+.column:hover{
+  transform: scale(1.1);
+}
+
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 60px 20px;
+  justify-content: center;
+}
+
+.column {
+  background:  linear-gradient(rgba(0, 60, 50, 0.5), rgba(0, 60, 50, 0.5));
+  border-radius: 10px;
+  padding: 25px;
+  max-width: 500px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.column h2 {
+  color: #004c3f;
+  margin-bottom: 10px;
+}
+
+.page-title {
+  background-color:#80fa96 ;
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.page-title h1 {
+  font-size: 2.2em;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 60px 20px;
+}
+
+.service-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transition: 0.5s;
+  transform: translate(30px, 10px);
+}
+
+.service-card h3 {
+  color: #004c3f;
+  margin-bottom: 10px;
+}
+
+.about-intro {
+  display: grid;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 60px 20px;
+  justify-content: center;
+}
+.about-text:hover{
+  transition: 0.5s;
+  transform: scale(1.1);
+}
+
+.about-text {
+  background:  linear-gradient(rgba(0, 60, 50, 0.5), rgba(0, 60, 50, 0.5));
+  border-radius: 10px;
+  padding: 25px;
+  max-width: 500px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.about-values {
+  background-color: #e8f5f2;
+  padding: 60px 20px;
+}
+
+.about-values ul {
+  list-style: none;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.about-values li {
+  margin-bottom: 15px;
+}
+
+.about-values strong {
+  color: #004c3f;
+}
+
+.about-team {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: white;
+}
+
+.about-team h2 {
+  color: #004c3f;
+  margin-bottom: 10px;
+}
+
+.contact-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 20px;
+}
+
+.contact-form {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.contact-form:hover{
+  transform: scale(1.1);
+}
+
+.contact-form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+.contact-form button {
+  margin-top: 20px;
+  background-color: #004c3f;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #00b894;
+   transition: 0.5s;
+  transform: scale(1.5);
+}
+
+.company-info {
+  max-width: 400px;
+  background-color: #e8f5f2;
+  padding: 30px;
+  border-radius: 10px;
+}
+.company-info:hover{
+  transform: scale(1.1);
+}
+.company-info h3 {
+  color: #004c3f;
+  margin-bottom: 15px;
+}
+
+footer {
+  background-color: #004c3f;
+  color: #fff;
+  text-align: center;
+  padding: 20px 10px;
+  margin-top: 40px;
+}
+
+footer a {
+  color: #00b894;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .content,
+  .about-intro,
+  .contact-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service-card {
+    max-width: 100%;
+  }
+
+  .contact-form,
+  .company-info {
+    width: 100%;
+  }
+}
+.about-img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.team-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.team-member {
+  background-color: #e8f5f2;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  width: 250px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.team-member:hover {
+  transform: scale(1.05);
+}
+
+.team-member img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
